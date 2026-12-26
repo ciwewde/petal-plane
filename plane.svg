@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 538" width="1040" height="538" role="img" aria-labelledby="title desc">
+<title id="title">一个像素能不能改变分档结果？</title>
+<desc id="desc">等效直径为64毫米的合成平面花形倾斜45度，粗算53.86毫米，校正为64.02毫米。将轮廓内缩和外扩一个像素，示例中两次结果分别为61.83与66.20毫米，跨越63毫米示例阈值，留给人工复核。</desc>
+<defs><linearGradient id="leaf" x2="0.92" y2="0.4"><stop stop-color="#f4c883"/><stop offset="0.5" stop-color="#e07b5c"/><stop offset="1" stop-color="#9d4646"/></linearGradient></defs>
+<rect width="1040" height="538" rx="24" fill="#faf8f1"/>
+<g font-family="Hiragino Sans GB, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#193d33">
+<text x="44" y="54" text-anchor="start" font-weight="700" font-size="32" fill="#163c33">同一片花形平板，斜放后变小了吗？</text>
+<text x="993" y="52" text-anchor="end" font-weight="400" font-size="19" fill="#536f65">几何模拟   /   单位 mm</text>
+<polygon points="256.2,203.1 252.9,207.4 248.0,210.4 242.2,212.4 236.4,213.8 231.4,215.4 227.6,217.7 225.0,221.3 223.0,226.1 221.1,231.8 218.6,237.4 215.1,242.0 210.6,244.9 205.3,245.6 199.7,244.3 194.2,241.6 189.1,238.5 184.5,236.0 180.1,235.0 175.7,235.7 170.9,237.7 165.5,240.3 159.8,242.5 154.1,243.4 148.9,242.2 144.6,238.9 141.6,234.0 139.6,228.2 138.2,222.4 136.6,217.4 134.3,213.6 130.7,211.0 125.9,209.0 120.2,207.1 114.6,204.6 110.0,201.1 107.1,196.6 106.4,191.3 107.7,185.7 110.4,180.2 113.5,175.1 116.0,170.5 117.0,166.1 116.3,161.7 114.3,156.9 111.7,151.5 109.5,145.8 108.6,140.1 109.8,134.9 113.1,130.6 118.0,127.6 123.8,125.6 129.6,124.2 134.6,122.6 138.4,120.3 141.0,116.7 143.0,111.9 144.9,106.2 147.4,100.6 150.9,96.0 155.4,93.1 160.7,92.4 166.3,93.7 171.8,96.4 176.9,99.5 181.5,102.0 185.9,103.0 190.3,102.3 195.1,100.3 200.5,97.7 206.2,95.5 211.9,94.6 217.1,95.8 221.4,99.1 224.4,104.0 226.4,109.8 227.8,115.6 229.4,120.6 231.7,124.4 235.3,127.0 240.1,129.0 245.8,130.9 251.4,133.4 256.0,136.9 258.9,141.4 259.6,146.7 258.3,152.3 255.6,157.8 252.5,162.9 250.0,167.5 249.0,171.9 249.7,176.3 251.7,181.1 254.3,186.5 256.5,192.2 257.4,197.9" fill="#fae1b3" stroke="#aa593d" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M183 169L246 198" stroke="#c06b43" stroke-width="1.5" stroke-linecap="round" />
+<path d="M183 169L207 234" stroke="#c06b43" stroke-width="1.5" stroke-linecap="round" />
+<path d="M183 169L154 232" stroke="#c06b43" stroke-width="1.5" stroke-linecap="round" />
+<path d="M183 169L118 193" stroke="#c06b43" stroke-width="1.5" stroke-linecap="round" />
+<path d="M183 169L120 140" stroke="#c06b43" stroke-width="1.5" stroke-linecap="round" />
+<path d="M183 169L159 104" stroke="#c06b43" stroke-width="1.5" stroke-linecap="round" />
+<path d="M183 169L212 106" stroke="#c06b43" stroke-width="1.5" stroke-linecap="round" />
+<path d="M183 169L248 145" stroke="#c06b43" stroke-width="1.5" stroke-linecap="round" />
+<circle cx="183" cy="169" r="16" fill="#b45b46"/>
+<text x="183" y="280" text-anchor="middle" font-weight="400" font-size="22" fill="#425e55">已知等效直径</text>
+<text x="183" y="323" text-anchor="middle" font-weight="700" font-size="40" fill="#143b31">64.00</text>
+<polygon points="573.9,194.1 570.8,198.7 566.5,202.2 561.6,204.8 556.8,206.8 552.6,208.8 549.3,211.4 546.8,215.2 544.7,220.2 542.6,225.9 540.0,231.7 536.7,236.6 532.8,239.8 528.6,241.0 524.3,240.1 520.3,237.9 516.8,235.3 513.5,233.3 510.3,232.7 506.8,233.7 502.9,236.1 498.6,239.0 494.0,241.6 489.6,242.9 485.9,242.2 483.1,239.4 481.4,234.9 480.7,229.5 480.3,224.2 479.8,219.6 478.5,216.2 476.2,214.0 472.9,212.6 469.1,211.3 465.4,209.5 462.4,206.7 460.9,202.7 461.1,197.9 462.7,192.5 465.3,187.2 468.1,182.2 470.4,177.6 471.7,173.5 471.7,169.5 470.8,165.3 469.6,160.8 468.7,155.8 468.8,150.7 470.2,145.8 473.0,141.6 476.9,138.2 481.3,135.7 485.6,133.7 489.4,131.7 492.4,129.1 494.7,125.4 496.7,120.8 498.8,115.4 501.2,110.0 504.3,105.3 507.9,102.1 511.9,100.7 515.9,101.1 519.7,102.8 523.1,104.9 526.3,106.5 529.5,106.9 532.9,105.7 536.8,103.1 541.1,100.0 545.7,97.1 550.2,95.5 554.1,95.8 557.1,98.2 558.9,102.4 559.9,107.6 560.4,112.8 561.1,117.3 562.5,120.6 565.1,122.7 568.7,123.9 573.0,125.0 577.3,126.6 580.6,129.3 582.5,133.3 582.5,138.3 580.9,144.0 578.1,149.7 575.1,155.0 572.6,159.8 571.4,164.2 571.4,168.4 572.6,172.9 574.1,177.9 575.3,183.3 575.4,188.8" fill="url(#leaf)" stroke="#aa593d" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M520 169L566 190" stroke="#fae1b3" stroke-width="1.5" stroke-linecap="round" />
+<path d="M520 169L531 230" stroke="#fae1b3" stroke-width="1.5" stroke-linecap="round" />
+<path d="M520 169L491 232" stroke="#fae1b3" stroke-width="1.5" stroke-linecap="round" />
+<path d="M520 169L469 198" stroke="#fae1b3" stroke-width="1.5" stroke-linecap="round" />
+<path d="M520 169L477 149" stroke="#fae1b3" stroke-width="1.5" stroke-linecap="round" />
+<path d="M520 169L510 111" stroke="#fae1b3" stroke-width="1.5" stroke-linecap="round" />
+<path d="M520 169L549 106" stroke="#fae1b3" stroke-width="1.5" stroke-linecap="round" />
+<path d="M520 169L574 138" stroke="#fae1b3" stroke-width="1.5" stroke-linecap="round" />
+<circle cx="520" cy="169" r="16" fill="#b45b46"/>
+<text x="520" y="280" text-anchor="middle" font-weight="400" font-size="22" fill="#425e55">倾斜 45° · 按正面估算</text>
+<text x="520" y="323" text-anchor="middle" font-weight="700" font-size="40" fill="#a94a36">53.86</text>
+<polygon points="930.2,203.1 926.9,207.4 922.0,210.4 916.2,212.4 910.4,213.8 905.4,215.4 901.6,217.7 899.0,221.3 897.0,226.1 895.1,231.8 892.6,237.4 889.1,242.0 884.6,244.9 879.3,245.6 873.7,244.3 868.2,241.6 863.1,238.5 858.5,236.0 854.1,235.0 849.7,235.7 844.9,237.7 839.5,240.3 833.8,242.5 828.1,243.4 822.9,242.2 818.6,238.9 815.6,234.0 813.6,228.2 812.2,222.4 810.6,217.4 808.3,213.6 804.7,211.0 799.9,209.0 794.2,207.1 788.6,204.6 784.0,201.1 781.1,196.6 780.4,191.3 781.7,185.7 784.4,180.2 787.5,175.1 790.0,170.5 791.0,166.1 790.3,161.7 788.3,156.9 785.7,151.5 783.5,145.8 782.6,140.1 783.8,134.9 787.1,130.6 792.0,127.6 797.8,125.6 803.6,124.2 808.6,122.6 812.4,120.3 815.0,116.7 817.0,111.9 818.9,106.2 821.4,100.6 824.9,96.0 829.4,93.1 834.7,92.4 840.3,93.7 845.8,96.4 850.9,99.5 855.5,102.0 859.9,103.0 864.3,102.3 869.1,100.3 874.5,97.7 880.2,95.5 885.9,94.6 891.1,95.8 895.4,99.1 898.4,104.0 900.4,109.8 901.8,115.6 903.4,120.6 905.7,124.4 909.3,127.0 914.1,129.0 919.8,130.9 925.4,133.4 930.0,136.9 932.9,141.4 933.6,146.7 932.3,152.3 929.6,157.8 926.5,162.9 924.0,167.5 923.0,171.9 923.7,176.3 925.7,181.1 928.3,186.5 930.5,192.2 931.4,197.9" fill="#d9e9da" stroke="#317857" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M857 169L920 198" stroke="#71a489" stroke-width="1.5" stroke-linecap="round" />
+<path d="M857 169L881 234" stroke="#71a489" stroke-width="1.5" stroke-linecap="round" />
+<path d="M857 169L828 232" stroke="#71a489" stroke-width="1.5" stroke-linecap="round" />
+<path d="M857 169L792 193" stroke="#71a489" stroke-width="1.5" stroke-linecap="round" />
+<path d="M857 169L794 140" stroke="#71a489" stroke-width="1.5" stroke-linecap="round" />
+<path d="M857 169L833 104" stroke="#71a489" stroke-width="1.5" stroke-linecap="round" />
+<path d="M857 169L886 106" stroke="#71a489" stroke-width="1.5" stroke-linecap="round" />
+<path d="M857 169L922 145" stroke="#71a489" stroke-width="1.5" stroke-linecap="round" />
+<circle cx="857" cy="169" r="16" fill="#317856"/>
+<text x="857" y="280" text-anchor="middle" font-weight="400" font-size="22" fill="#425e55">用深度拟合平面</text>
+<text x="857" y="323" text-anchor="middle" font-weight="700" font-size="40" fill="#226548">64.02</text>
+<path d="M334 169L368 169" stroke="#acb7a7" stroke-width="3" stroke-linecap="round" />
+<path d="M359 160L368 169" stroke="#acb7a7" stroke-width="3" stroke-linecap="round" />
+<path d="M359 178L368 169" stroke="#acb7a7" stroke-width="3" stroke-linecap="round" />
+<path d="M671 169L705 169" stroke="#acb7a7" stroke-width="3" stroke-linecap="round" />
+<path d="M696 160L705 169" stroke="#acb7a7" stroke-width="3" stroke-linecap="round" />
+<path d="M696 178L705 169" stroke="#acb7a7" stroke-width="3" stroke-linecap="round" />
+<rect x="26" y="349" width="988" height="165" rx="18" fill="#163d34"/>
+<text x="54" y="388" text-anchor="start" font-weight="700" font-size="24" fill="#f9f6e9">轮廓偏移一个像素</text>
+<text x="54" y="428" text-anchor="start" font-weight="400" font-size="20" fill="#cae1d3">结果跨过 63 mm 示例线</text>
+<text x="54" y="475" text-anchor="start" font-weight="700" font-size="26" fill="#f7c77d">建议复核</text>
+<path d="M372 431L963 431" stroke="#67857b" stroke-width="2" stroke-linecap="round" />
+<path d="M421 431L910 431" stroke="#90dbc0" stroke-width="5" stroke-linecap="round" />
+<path d="M552 402L552 477" stroke="#ffc87e" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 6"/>
+<text x="552" y="392" text-anchor="middle" font-weight="700" font-size="20" fill="#ffd58a">63</text>
+<circle cx="421" cy="431" r="8.5" fill="#fff6d9" stroke="#cbebd4" stroke-width="2"/>
+<text x="421" y="405" text-anchor="middle" font-weight="700" font-size="25" fill="#ffffff">61.83</text>
+<text x="421" y="475" text-anchor="middle" font-weight="400" font-size="19" fill="#cbe0d4">内缩</text>
+<circle cx="666" cy="431" r="8.5" fill="#fff6d9" stroke="#cbebd4" stroke-width="2"/>
+<text x="666" y="405" text-anchor="middle" font-weight="700" font-size="25" fill="#ffffff">64.02</text>
+<text x="666" y="475" text-anchor="middle" font-weight="400" font-size="19" fill="#cbe0d4">原轮廓</text>
+<circle cx="910" cy="431" r="8.5" fill="#fff6d9" stroke="#cbebd4" stroke-width="2"/>
+<text x="910" y="405" text-anchor="middle" font-weight="700" font-size="25" fill="#ffffff">66.20</text>
+<text x="910" y="475" text-anchor="middle" font-weight="400" font-size="19" fill="#cbe0d4">外扩</text>
+</g></svg>
